@@ -117,6 +117,8 @@ app.get("/summary", (req, res) => {
 });
 
 
-app.listen(port, "192.168.29.236", () => {
-  console.log(`🚀 Server running at http://192.168.29.236:${port}`);
+const PORT = process.env.PORT || 3000;
+
+app.listen(PORT, () => {
+  console.log("Render Server running on port " + PORT);
 });
