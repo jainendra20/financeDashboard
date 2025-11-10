@@ -1,0 +1,444 @@
+{
+  "transactions": [
+    {
+      "transactionId": "T1001",
+      "amount": 1200,
+      "category": "Grocery",
+      "status": "SUCCESS",
+      "description": "Purchased2 groceries at Big Bazaar",
+      "createdAt": "2025-11-01T10:20:30Z"
+    },
+    {
+      "transactionId": "T1002",
+      "amount": 299,
+      "category": "Online",
+      "status": "SUCCESS",
+      "description": "Bought headphones from Amazon",
+      "createdAt": "2025-11-01T12:10:25Z"
+    },
+    {
+      "transactionId": "T1003",
+      "amount": 1800,
+      "category": "Dining",
+      "status": "SUCCESS",
+      "description": "Dinner at Barbeque Nation",
+      "createdAt": "2025-11-01T13:45:00Z"
+    },
+    {
+      "transactionId": "T1004",
+      "amount": 4999,
+      "category": "Shopping",
+      "status": "SUCCESS",
+      "description": "Bought new shoes from Nike Store",
+      "createdAt": "2025-11-02T09:00:00Z"
+    },
+    {
+      "transactionId": "T1005",
+      "amount": 250,
+      "category": "Transport",
+      "status": "SUCCESS",
+      "description": "Ola cab ride to airport",
+      "createdAt": "2025-11-02T10:20:30Z"
+    },
+    {
+      "transactionId": "T1006",
+      "amount": 899,
+      "category": "Entertainment",
+      "status": "SUCCESS",
+      "description": "Movie tickets for Avengers",
+      "createdAt": "2025-11-02T15:15:30Z"
+    },
+    {
+      "transactionId": "T1007",
+      "amount": 6500,
+      "category": "Electronics",
+      "status": "SUCCESS",
+      "description": "Bought smartwatch from Croma",
+      "createdAt": "2025-11-02T17:25:10Z"
+    },
+    {
+      "transactionId": "T1008",
+      "amount": 120,
+      "category": "Grocery",
+      "status": "SUCCESS",
+      "description": "Milk and bread from local store",
+      "createdAt": "2025-11-03T08:40:00Z"
+    },
+    {
+      "transactionId": "T1009",
+      "amount": 2200,
+      "category": "Shopping",
+      "status": "PENDING",
+      "description": "Clothing order on Flipkart",
+      "createdAt": "2025-11-03T10:10:00Z"
+    },
+    {
+      "transactionId": "T1010",
+      "amount": 1300,
+      "category": "Utilities",
+      "status": "SUCCESS",
+      "description": "Electricity bill payment",
+      "createdAt": "2025-11-03T12:05:45Z"
+    },
+    {
+      "transactionId": "T1001",
+      "category": "GROCERY",
+      "amount": "540",
+      "status": "SUCCESS",
+      "createdAt": "2025-11-01T08:10:00Z",
+      "description": "Bought vegetables and fruits",
+      "upload_id": "cc83b2a2-782b-4680-8137-3586b8cde3c4"
+    },
+    {
+      "transactionId": "T1002",
+      "category": "SHOPPING",
+      "amount": "1299",
+      "status": "SUCCESS",
+      "createdAt": "2025-11-01T09:45:30Z",
+      "description": "Ordered shoes online",
+      "upload_id": "cc83b2a2-782b-4680-8137-3586b8cde3c4"
+    },
+    {
+      "transactionId": "T1003",
+      "category": "ELECTRONICS",
+      "amount": "4500",
+      "status": "SUCCESS",
+      "createdAt": "2025-11-01T10:20:15Z",
+      "description": "New Bluetooth headset",
+      "upload_id": "cc83b2a2-782b-4680-8137-3586b8cde3c4"
+    },
+    {
+      "transactionId": "T1004",
+      "category": "RECHARGE",
+      "amount": "249",
+      "status": "FAILED",
+      "createdAt": "2025-11-01T11:05:45Z",
+      "description": "Mobile recharge failure",
+      "upload_id": "cc83b2a2-782b-4680-8137-3586b8cde3c4"
+    },
+    {
+      "transactionId": "T1005",
+      "category": "UTILITY",
+      "amount": "1899",
+      "status": "SUCCESS",
+      "createdAt": "2025-11-01T12:30:00Z",
+      "description": "Electricity bill payment",
+      "upload_id": "cc83b2a2-782b-4680-8137-3586b8cde3c4"
+    },
+    {
+      "transactionId": "T1006",
+      "category": "TRAVEL",
+      "amount": "3200",
+      "status": "SUCCESS",
+      "createdAt": "2025-11-01T13:40:30Z",
+      "description": "Booked train tickets",
+      "upload_id": "cc83b2a2-782b-4680-8137-3586b8cde3c4"
+    },
+    {
+      "transactionId": "T1007",
+      "category": "ENTERTAINMENT",
+      "amount": "799",
+      "status": "SUCCESS",
+      "createdAt": "2025-11-01T14:15:45Z",
+      "description": "Netflix annual subscription",
+      "upload_id": "cc83b2a2-782b-4680-8137-3586b8cde3c4"
+    },
+    {
+      "transactionId": "T1008",
+      "category": "GROCERY",
+      "amount": "620",
+      "status": "SUCCESS",
+      "createdAt": "2025-11-01T15:50:00Z",
+      "description": "Bought dairy products",
+      "upload_id": "cc83b2a2-782b-4680-8137-3586b8cde3c4"
+    },
+    {
+      "transactionId": "T1009",
+      "category": "SHOPPING",
+      "amount": "2300",
+      "status": "PENDING",
+      "createdAt": "2025-11-01T16:35:20Z",
+      "description": "Amazon order payment pending",
+      "upload_id": "cc83b2a2-782b-4680-8137-3586b8cde3c4"
+    },
+    {
+      "transactionId": "T1010",
+      "category": "RENT",
+      "amount": "15000",
+      "status": "SUCCESS",
+      "createdAt": "2025-11-01T17:00:00Z",
+      "description": "Monthly house rent",
+      "upload_id": "cc83b2a2-782b-4680-8137-3586b8cde3c4"
+    },
+    {
+      "transactionId": "T1001",
+      "category": "GROCERY",
+      "amount": "540",
+      "status": "SUCCESS",
+      "createdAt": "2025-11-01T08:10:00Z",
+      "description": "Bought vegetables and fruits",
+      "upload_id": "b41e0c25-3c05-4d5f-b2e2-6996f109d9af"
+    },
+    {
+      "transactionId": "T1002",
+      "category": "SHOPPING",
+      "amount": "1299",
+      "status": "SUCCESS",
+      "createdAt": "2025-11-01T09:45:30Z",
+      "description": "Ordered shoes online",
+      "upload_id": "b41e0c25-3c05-4d5f-b2e2-6996f109d9af"
+    },
+    {
+      "transactionId": "T1003",
+      "category": "ELECTRONICS",
+      "amount": "4500",
+      "status": "SUCCESS",
+      "createdAt": "2025-11-01T10:20:15Z",
+      "description": "New Bluetooth headset",
+      "upload_id": "b41e0c25-3c05-4d5f-b2e2-6996f109d9af"
+    },
+    {
+      "transactionId": "T1004",
+      "category": "RECHARGE",
+      "amount": "249",
+      "status": "FAILED",
+      "createdAt": "2025-11-01T11:05:45Z",
+      "description": "Mobile recharge failure",
+      "upload_id": "b41e0c25-3c05-4d5f-b2e2-6996f109d9af"
+    },
+    {
+      "transactionId": "T1005",
+      "category": "UTILITY",
+      "amount": "1899",
+      "status": "SUCCESS",
+      "createdAt": "2025-11-01T12:30:00Z",
+      "description": "Electricity bill payment",
+      "upload_id": "b41e0c25-3c05-4d5f-b2e2-6996f109d9af"
+    },
+    {
+      "transactionId": "T1006",
+      "category": "TRAVEL",
+      "amount": "3200",
+      "status": "SUCCESS",
+      "createdAt": "2025-11-01T13:40:30Z",
+      "description": "Booked train tickets",
+      "upload_id": "b41e0c25-3c05-4d5f-b2e2-6996f109d9af"
+    },
+    {
+      "transactionId": "T1007",
+      "category": "ENTERTAINMENT",
+      "amount": "799",
+      "status": "SUCCESS",
+      "createdAt": "2025-11-01T14:15:45Z",
+      "description": "Netflix annual subscription",
+      "upload_id": "b41e0c25-3c05-4d5f-b2e2-6996f109d9af"
+    },
+    {
+      "transactionId": "T1008",
+      "category": "GROCERY",
+      "amount": "620",
+      "status": "SUCCESS",
+      "createdAt": "2025-11-01T15:50:00Z",
+      "description": "Bought dairy products",
+      "upload_id": "b41e0c25-3c05-4d5f-b2e2-6996f109d9af"
+    },
+    {
+      "transactionId": "T1009",
+      "category": "SHOPPING",
+      "amount": "2300",
+      "status": "PENDING",
+      "createdAt": "2025-11-01T16:35:20Z",
+      "description": "Amazon order payment pending",
+      "upload_id": "b41e0c25-3c05-4d5f-b2e2-6996f109d9af"
+    },
+    {
+      "transactionId": "T1010",
+      "category": "RENT",
+      "amount": "15000",
+      "status": "SUCCESS",
+      "createdAt": "2025-11-01T17:00:00Z",
+      "description": "Monthly house rent",
+      "upload_id": "b41e0c25-3c05-4d5f-b2e2-6996f109d9af"
+    },
+    {
+      "transactionId": "T1001",
+      "category": "GROCERY",
+      "amount": "540",
+      "status": "SUCCESS",
+      "createdAt": "2025-11-01T08:10:00Z",
+      "description": "Bought vegetables and fruits",
+      "upload_id": "058574e2-ce25-416f-b08b-0b51dbf23445"
+    },
+    {
+      "transactionId": "T1002",
+      "category": "SHOPPING",
+      "amount": "1299",
+      "status": "SUCCESS",
+      "createdAt": "2025-11-01T09:45:30Z",
+      "description": "Ordered shoes online",
+      "upload_id": "058574e2-ce25-416f-b08b-0b51dbf23445"
+    },
+    {
+      "transactionId": "T1003",
+      "category": "ELECTRONICS",
+      "amount": "4500",
+      "status": "SUCCESS",
+      "createdAt": "2025-11-01T10:20:15Z",
+      "description": "New Bluetooth headset",
+      "upload_id": "058574e2-ce25-416f-b08b-0b51dbf23445"
+    },
+    {
+      "transactionId": "T1004",
+      "category": "RECHARGE",
+      "amount": "249",
+      "status": "FAILED",
+      "createdAt": "2025-11-01T11:05:45Z",
+      "description": "Mobile recharge failure",
+      "upload_id": "058574e2-ce25-416f-b08b-0b51dbf23445"
+    },
+    {
+      "transactionId": "T1005",
+      "category": "UTILITY",
+      "amount": "1899",
+      "status": "SUCCESS",
+      "createdAt": "2025-11-01T12:30:00Z",
+      "description": "Electricity bill payment",
+      "upload_id": "058574e2-ce25-416f-b08b-0b51dbf23445"
+    },
+    {
+      "transactionId": "T1006",
+      "category": "TRAVEL",
+      "amount": "3200",
+      "status": "SUCCESS",
+      "createdAt": "2025-11-01T13:40:30Z",
+      "description": "Booked train tickets",
+      "upload_id": "058574e2-ce25-416f-b08b-0b51dbf23445"
+    },
+    {
+      "transactionId": "T1007",
+      "category": "ENTERTAINMENT",
+      "amount": "799",
+      "status": "SUCCESS",
+      "createdAt": "2025-11-01T14:15:45Z",
+      "description": "Netflix annual subscription",
+      "upload_id": "058574e2-ce25-416f-b08b-0b51dbf23445"
+    },
+    {
+      "transactionId": "T1008",
+      "category": "GROCERY",
+      "amount": "620",
+      "status": "SUCCESS",
+      "createdAt": "2025-11-01T15:50:00Z",
+      "description": "Bought dairy products",
+      "upload_id": "058574e2-ce25-416f-b08b-0b51dbf23445"
+    },
+    {
+      "transactionId": "T1009",
+      "category": "SHOPPING",
+      "amount": "2300",
+      "status": "PENDING",
+      "createdAt": "2025-11-01T16:35:20Z",
+      "description": "Amazon order payment pending",
+      "upload_id": "058574e2-ce25-416f-b08b-0b51dbf23445"
+    },
+    {
+      "transactionId": "T1010",
+      "category": "RENT",
+      "amount": "15000",
+      "status": "SUCCESS",
+      "createdAt": "2025-11-01T17:00:00Z",
+      "description": "Monthly house rent",
+      "upload_id": "058574e2-ce25-416f-b08b-0b51dbf23445"
+    },
+    {
+      "transactionId": "T1001",
+      "category": "GROCERY",
+      "amount": "540",
+      "status": "SUCCESS",
+      "createdAt": "2025-11-01T08:10:00Z",
+      "description": "Bought vegetables and fruits",
+      "upload_id": "2d0e983e-f55e-48f9-9bb2-518cdc5aa449"
+    },
+    {
+      "transactionId": "T1002",
+      "category": "SHOPPING",
+      "amount": "1299",
+      "status": "SUCCESS",
+      "createdAt": "2025-11-01T09:45:30Z",
+      "description": "Ordered shoes online",
+      "upload_id": "2d0e983e-f55e-48f9-9bb2-518cdc5aa449"
+    },
+    {
+      "transactionId": "T1003",
+      "category": "ELECTRONICS",
+      "amount": "4500",
+      "status": "SUCCESS",
+      "createdAt": "2025-11-01T10:20:15Z",
+      "description": "New Bluetooth headset",
+      "upload_id": "2d0e983e-f55e-48f9-9bb2-518cdc5aa449"
+    },
+    {
+      "transactionId": "T1004",
+      "category": "RECHARGE",
+      "amount": "249",
+      "status": "FAILED",
+      "createdAt": "2025-11-01T11:05:45Z",
+      "description": "Mobile recharge failure",
+      "upload_id": "2d0e983e-f55e-48f9-9bb2-518cdc5aa449"
+    },
+    {
+      "transactionId": "T1005",
+      "category": "UTILITY",
+      "amount": "1899",
+      "status": "SUCCESS",
+      "createdAt": "2025-11-01T12:30:00Z",
+      "description": "Electricity bill payment",
+      "upload_id": "2d0e983e-f55e-48f9-9bb2-518cdc5aa449"
+    },
+    {
+      "transactionId": "T1006",
+      "category": "TRAVEL",
+      "amount": "3200",
+      "status": "SUCCESS",
+      "createdAt": "2025-11-01T13:40:30Z",
+      "description": "Booked train tickets",
+      "upload_id": "2d0e983e-f55e-48f9-9bb2-518cdc5aa449"
+    },
+    {
+      "transactionId": "T1007",
+      "category": "ENTERTAINMENT",
+      "amount": "799",
+      "status": "SUCCESS",
+      "createdAt": "2025-11-01T14:15:45Z",
+      "description": "Netflix annual subscription",
+      "upload_id": "2d0e983e-f55e-48f9-9bb2-518cdc5aa449"
+    },
+    {
+      "transactionId": "T1008",
+      "category": "GROCERY",
+      "amount": "620",
+      "status": "SUCCESS",
+      "createdAt": "2025-11-01T15:50:00Z",
+      "description": "Bought dairy products",
+      "upload_id": "2d0e983e-f55e-48f9-9bb2-518cdc5aa449"
+    },
+    {
+      "transactionId": "T1009",
+      "category": "SHOPPING",
+      "amount": "2300",
+      "status": "PENDING",
+      "createdAt": "2025-11-01T16:35:20Z",
+      "description": "Amazon order payment pending",
+      "upload_id": "2d0e983e-f55e-48f9-9bb2-518cdc5aa449"
+    },
+    {
+      "transactionId": "T1010",
+      "category": "RENT",
+      "amount": "15000",
+      "status": "SUCCESS",
+      "createdAt": "2025-11-01T17:00:00Z",
+      "description": "Monthly house rent",
+      "upload_id": "2d0e983e-f55e-48f9-9bb2-518cdc5aa449"
+    }
+  ]
+}
